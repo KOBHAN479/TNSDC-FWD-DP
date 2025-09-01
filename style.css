@@ -1,0 +1,36 @@
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  display: flex;
+
+  flex-direction: column;
+
+  height: 100vh;
+
+  font-family: Arial, sans-serif;
+
+  background: #f4f4f9;
+
+}
+
+.toolbar {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 10px;
+
+  backgroun
+
